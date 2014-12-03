@@ -6,10 +6,8 @@ There are many ways to contribute, including donating a new project, reporting o
 
 ### How to add a project?
 In order to get a new project added to this organization, follow this process:
-1.File a 'new project proposal' issue at [/manage/issues/new](https://github.com/adobe-marketing-cloud/manage/issues/new)
-
+1. File a 'new project proposal' issue at
 2. Have 1 or more members to champion your proposal and create a new repo
-
 3. Add collaborators to your new repo
 
 ### Help reviewing contributions
