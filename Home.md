@@ -22,3 +22,6 @@ See how to perform pull requests at [https://help.github.com/articles/using-pull
 
 ### Help reviewing contributions
 Reviewing code contributed by other people is a great option. To do this see your-favourite-project-url/pulls to see the open pull requests. 
+
+### Blog about some cool stuff
+Blogging is the best way to share your experiences.
