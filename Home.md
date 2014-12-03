@@ -1,4 +1,3 @@
-# Welcome to Marketing Cloud OpenDeveloper
 This is a collaborative space for developers. Get or contribute SDKs, samples and tools. Contributed by Adobe engineering and the whole developer community.
 
 ## How to contribute?
