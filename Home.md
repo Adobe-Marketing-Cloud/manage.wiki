@@ -15,8 +15,9 @@ In order to get a new project added to this organization, follow this process:
 * Have 1 or more members to champion your proposal and create a new repo
 * Add collaborators to your new repo
 
-### How to contribute code
+### How to contribute code?
 New code contributions should be primarily made using GitHub pull requests. This involves you creating a personal fork of the project, adding your new code to a branch in your fork, and then triggering a pull request.
+
 See how to perform pull requests at [https://help.github.com/articles/using-pull-requests](https://help.github.com/articles/using-pull-requests). In the terms used in that article, we use both the **Fork & Pull** and the **Shared Repository** models.
 
 ### Help reviewing contributions
