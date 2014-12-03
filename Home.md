@@ -2,7 +2,12 @@
 This is a collaborative space for developers. Get or contribute SDKs, samples and tools. Contributed by Adobe engineering and the whole developer community.
 
 ## How to contribute?
-There are many ways to contribute, including donating a new project, reporting or fixing bugs or participating in code reviews. Bloggers are welcome, too. 
+There are many ways to contribute:
+* Start a new project
+* Contribute code to an existing project, including new features or bug fixes
+* Report bugs or ideas
+* Review code contributed by others
+* Blog about some cool stuff
 
 ### How to add a project?
 In order to get a new project added to this organization, follow this process:
@@ -10,5 +15,9 @@ In order to get a new project added to this organization, follow this process:
 * Have 1 or more members to champion your proposal and create a new repo
 * Add collaborators to your new repo
 
+### How to contribute code
+New code contributions should be primarily made using GitHub pull requests. This involves you creating a personal fork of the project, adding your new code to a branch in your fork, and then triggering a pull request.
+See how to perform pull requests at [https://help.github.com/articles/using-pull-requests](https://help.github.com/articles/using-pull-requests). In the terms used in that article, we use both the **Fork & Pull** and the **Shared Repository** models.
+
 ### Help reviewing contributions
-Reviewing code contributed by other people is a great option. To do this see your-favourite-project/pulls to see the open pull requests. 
+Reviewing code contributed by other people is a great option. To do this see your-favourite-project-url/pulls to see the open pull requests. 
