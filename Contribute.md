@@ -15,5 +15,12 @@ Reviewing code contributed by other people is a great option. To do this see you
 ## Blog about some cool stuff
 Blogging is the best way to share your experiences.
 
-## Open Source Licensing
-Make sure your code provides information about its license. See https://help.github.com/articles/open-source-licensing/ for more info on licensing code on github.
+## Open Source License
+Every project hosted here needs to be properly licensed and, where needed, covered by copyright. We support a number of open source license types and most of the code provided here is licensed under the Apache License, Version 2.0.
+
+## Contributor License Agreement
+By contributing your code to the Adobe Marketing Cloud Github Organisation you grant Adobe a non-exclusive, irrevocable, worldwide, royalty-free, sublicenseable, transferable license under all of Your relevant intellectual property rights (including copyright, patent, and any other rights), to use, copy, prepare derivative works of, distribute and publicly perform and display the Contributions on any licensing terms, including without limitation: (a) open source licenses like the Apache License, Version 2.0; and (b) binary, proprietary, or commercial licenses. Except for the licenses granted herein, You reserve all right, title, and interest in and to the Contribution.
+
+You confirm that you are able to grant us these rights. You represent that You are legally entitled to grant the above license. If Your employer has rights to intellectual property that You create, You represent that You have received permission to make the Contributions on behalf of that employer, or that Your employer has waived such rights for the Contributions.
+
+You represent that the Contributions are Your original works of authorship, and to Your knowledge, no other person claims, or has the right to claim, any right in any invention or patent related to the Contributions. You also represent that You are not legally obligated, whether by entering into an agreement or otherwise, in any way that conflicts with the terms of this license.
