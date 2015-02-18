@@ -2,7 +2,7 @@ This is a collaborative space for developers. Get or contribute SDKs, samples an
 
 ## [How to contribute?](https://github.com/Adobe-Marketing-Cloud/manage/wiki/Contribute)
 There are many ways to contribute:
-* Link your existing project from the directory
+* Link your existing project
 * Start a new project
 * Contribute code to an existing project, including new features or bug fixes
 * Report bugs or ideas
