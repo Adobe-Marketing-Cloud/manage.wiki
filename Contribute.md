@@ -1,4 +1,4 @@
-## How to link an existing project
+## How to link your existing project
 The directory at [adobe-marketing-cloud.github.io][1] is open for edits by any member of the community. Anyone can suggest a new project or any other improvement to the site. Just send a pull request to be reviewed and pushed.
 
 * To link a project: [see sample commit][2]
